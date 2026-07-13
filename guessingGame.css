@@ -1,0 +1,218 @@
+
+
+/* Fullscreen cover for the start screen */
+#start-screen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+		background-color: #f0e6d2; 
+    
+    /* Controls the slice transition speed and acceleration profile */
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    transition: clip-path 3.4s cubic-bezier(0.77, 0, 0.175, 1);
+    z-index: 10000;
+}
+#start-screen.slide-mask {
+	clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+}
+/* Hides elements when they shouldn't be visible */
+.hidden {
+    display: none !important;
+}
+/* Styled container to match your 'main' layout */
+.start-box {
+    background-color: #f0e6d2;
+    padding: 40px;
+    border: 3px solid black;
+    box-shadow: 8px 8px 0px #000;
+    border-radius: 4px;
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+		margin-top: -300px;
+}
+
+.start-title {
+    color: plum;
+    font-size: 3rem;
+    text-shadow: 4px 4px 0px #2c3e50;
+    text-transform: uppercase;
+    -webkit-text-stroke: 1px #000;
+    font-family: Orbitron;
+    margin-bottom: 5px;
+}
+
+.start-subtitle {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #000;
+		font-weight: bold;
+}
+
+/* Pop animation on your custom start button */
+.start-btn {
+    background-color: plum;
+    border: 2px solid #000;
+    box-shadow: 4px 4px 0px #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.start-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #000;
+}
+
+body {
+			font-family: "Courier New", Courier, monospace;
+			padding: 20px;
+			max-width: 650px;
+			margin: 0 auto;
+
+			/* comic book feel, beige background */
+			background-color: #f0e6d2; 
+			background-image: radial-gradient(#dcd1ba 20%, transparent 20%),
+							  radial-gradient(#dcd1ba 20%, transparent 20%); 
+		    background-size: 16px 16px;
+		    background-position: 0 0, 8px 8px; 
+		}
+		/* Custom navigation style positioned cleanly away from typing areas */
+.back-btn {
+    background-color: plum; 
+    border: 2px solid #000;
+    box-shadow: 3px 3px 0px #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+    
+    /* floats the button cleanly into the top left corner of your main box */
+    padding: 6px 12px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.back-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0px #000;
+}
+/* created main to keep page fresh if adding more graphics for readability */
+main { 
+			background-color: #f0e6d2;
+			padding: 30px;
+			border: 3px solid black;
+			box-shadow: 8px 8px 0px #000;
+			border-radius: 4px;
+			margin-top: 40px;
+		}
+input[type="number"],
+		.buttons {
+			font-size: 15px;
+			padding: 10px 15px;
+			vertical-align: middle;
+		}
+input[type="number"] {
+			width: 100px;
+		} 
+		
+	#heading1 {
+			color: plum;
+			font-size: 3rem;
+			text-shadow: 4px 4px 0px #2c3e50;
+			text-transform: uppercase;
+			-webkit-text-stroke: 1px #000;
+			margin-bottom: 10px;
+			font-family: Orbitron;
+			cursor: pointer;
+			transition: transform 0.4s ease, color 0.4s ease;
+		}
+	#heading1.touch-hover {
+			color: purple;
+			transform: scale(1.15);
+		}
+	#heading2 {
+			color: black;
+			font-size: 23px;
+			position: static;
+			padding-bottom: 10px;
+			border-bottom: 2px solid black;
+			
+		}
+	#heading2 span {
+			
+			/* Needed for the transform property to work  */
+		display: inline-block; 
+		transition: transform 0.6s ease, text-shadow 0.2s ease;
+			
+			/* this gives a 3D look */
+		text-shadow: 1px 1px 0px #c0392b, 
+               			 2px 2px 0px plum,
+               			 3px 3px 0px plum,
+               			 4px 4px 0px plum,
+               			 5px 5px 0px plum;	
+		}
+	#heading2 span.touch-hover {
+			
+			/* lifts letters by 5 pixels */
+		transform: translateY(-15px); 
+		transition: transform 0.1s ease;
+			
+			/* this gives a 3D look and extends the shadow by 5 pixels for the look */
+		text-shadow: 1px 1px 0px #c0392b, 
+             		 2px 2px 0px plum,
+             		 3px 3px 0px plum,
+             		 4px 4px 0px plum,
+             		 5px 5px 0px plum,
+						 6px 6px 0px plum,
+						 7px 7px 0px plum,
+						 8px 8px 0px plum,
+						 9px 9px 0px plum,
+						 10px 10px 0px plum;
+		}
+		#message {
+			color: navy;
+			font-family: sans-serif;
+			line-height: 1.5;
+		}
+		.buttons {
+			font-size: 15px;
+		}
+		#high-score-display {
+			font-size: 20px;
+			font-weight: bold;
+			font-family: Arial;
+			color: royalblue;
+		}
+		#lastScore {
+			font-size: 15px;
+			font-family: Arial;
+		}
+		.msg-high {
+			font-weight: bold;
+			color: #c0392b;
+		}
+		.msg-low {
+			font-weight: bold;
+			color: #2980b9;
+		}
+		.msg-correct {
+			font-size: 1.1rem;
+			color: #27ae60;
+		}
+		.my-msg {
+			font-size: 10px;
+			font-family: Orbitron;
+			font-weight: bold;
+			bottom: 10px;
+			left: 10px;
+			position: fixed;
+		}

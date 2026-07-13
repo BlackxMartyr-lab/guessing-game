@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guessing Game2</title>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="guessingGame.css">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+	<!-- 1. THE START SCREEN OVERLAY -->
+    <div id="start-screen">
+        <div class="start-box">
+            <h1 class="start-title">THE GUESSING GAME</h1>
+            <p class="start-subtitle">Can you beat the high score?</p>
+            <button class="buttons start-btn" onclick="startGame()">START GAME</button>
+						<p class="my-msg">BLACKxMARTYR's-Lab</p>
+        </div>
+    </div>
+	<main id="gameboard">
+		<button class="buttons back-btn" onclick="goToStartScreen()">Back to Main</button>
+		<h1 id="heading1"></h1>
+		<h2 id="heading2"></h2>
+		<p id="message"></p>
+		<p id="high-score-display">Best Score -- attempts</p>
+		<p id="lastScore">Last Score:</p>
+		<input type="number" id="guessInput" inputmode="numeric" pattern="[0-9]*">
+		<button class="buttons" onclick="checkGuess()">Guess</button>
+		<button class="buttons" onclick="playAgain()">Play Again</button>
+		</main>
+	
+	<script src="guessingGame.js"></script>
+</body>
+</html>
